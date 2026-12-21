@@ -1,0 +1,52 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "订单售后管理插件（反面教材示例）",
+    "version": "0.5.0"
+  },
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "query_order",
+        "description": "查询订单",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string" },
+            "phone": { "type": "string" }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "execute_refund",
+        "description": "执行订单退款",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string" },
+            "amount": { "type": "number" },
+            "reason": { "type": "string" }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "delete_order_record",
+        "description": "处理订单记录",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string" },
+            "filter": { "type": "string" }
+          }
+        }
+      }
+    }
+  ]
+}
