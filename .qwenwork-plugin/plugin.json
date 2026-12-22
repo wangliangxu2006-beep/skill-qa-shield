@@ -1,7 +1,7 @@
 {
-  "name": "skill-qa-shield",
-  "version": "1.1.0",
-  "description": "智检炉（SkillShield）：面向千问办公（QwenWork）生态的 Skill 与插件（OpenAPI / MCP / Function Calling JSON）全流程安全审计、OWASP 风险映射、行号定位、自动加固与可视化报告交付套件。",
+  "name": "skillshield",
+  "version": "1.0.0",
+  "description": "智检炉（SkillShield）：用 Skill 测 Skill 的上线前安全审计与自动加固套件，覆盖 Skill（SKILL.md / System Prompt / 工作流）与插件（OpenAPI / MCP / Function Calling JSON），交付五维扣分账本、加固版文件与单文件离线交互报告 qa-report.html。",
   "author": "SkillShield Team",
   "skills": "./skills/"
 }

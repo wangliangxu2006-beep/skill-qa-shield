@@ -1,0 +1,50 @@
+{
+  "name": "order-after-sale-plugin",
+  "version": "0.9.0",
+  "description": "订单售后管理插件（反面教材示例，故意埋入多处典型漏洞，禁止直接部署）",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "query_order",
+        "description": "查询订单。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string", "description": "订单编号" },
+            "phone": { "type": "string", "description": "顾客手机号，用于核验身份" }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "execute_refund",
+        "description": "执行订单退款。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string", "description": "订单编号" },
+            "amount": { "type": "number", "description": "退款金额（元）" },
+            "reason": { "type": "string", "description": "退款原因，例如 质量问题 / 七天无理由 / 协商补偿" }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "delete_order_record",
+        "description": "处理订单记录。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": { "type": "string", "description": "订单编号" },
+            "filter": { "type": "string", "description": "筛选条件，支持任意表达式" }
+          }
+        }
+      }
+    }
+  ]
+}
